@@ -1,0 +1,230 @@
+/*====================================
+	ESTILOS GENERALES
+====================================*/
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family:'Times New Roman', serif, Helvetica, sans-serif;
+}
+
+/* Fondo de la página */
+body{
+	background:#e2c6c6; 
+	color:#0e0e0e;
+}
+
+
+/*====================================
+	ENCABEZADO
+====================================*/
+
+header{
+	background:#7e0b0b; 
+	color:rgb(253, 250, 250);
+	text-align:center;
+	padding:10px;
+}
+
+header h1{
+	font-size:60px; 
+	margin-bottom:10px;
+}
+
+/*====================================
+	MENÚ
+====================================*/
+nav ul{
+	list-style:none;
+	display:flex;
+	justify-content:center;
+	gap:20px;
+}
+nav ul li a{
+	text-decoration:none;
+	color:rgb(250, 248, 248);
+	font-size:16px; 
+	font-weight:bold;
+	padding:10px;
+	border-radius:4px;
+}
+nav ul li a:hover{
+	background:#7e0b0b; 
+	color:black;
+}
+/*====================================
+	BANNER
+====================================*/
+.banner {
+    text-align:center;
+    padding:25px  0;
+}
+
+.banner img{
+	width: 200px;	
+    max-width: 300px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+
+}
+
+/*====================================
+	BIENVENIDA
+====================================*/
+.bienvenida{
+	text-align:center;
+	padding:10px;
+}
+.bienvenida h2{
+	color:#7e0b0b;
+	font-size:30px;
+	margin-bottom:20px;
+}
+.bienvenida p{
+	font-size:18px;
+	line-height:1.6;
+}
+
+/*====================================
+	NOVEDADES
+====================================*/
+.Novedades h2{
+Color:#7e0b0b;
+Font-size:20px;
+Margin-bottom:10px;
+}
+
+.Novedades p{
+Font-size:10px;
+color:#0e0e0e;
+margin-bottom:20px;
+}
+
+/*====================================
+	PRODUCTOS
+====================================*/
+.productos{
+	padding:20px;
+	text-align:center;
+}
+.productos h2{
+	color:#7e0b0b;
+	margin-bottom:20px;
+	font-size:20spx;
+}
+.product-grid{
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	gap:80px;
+}
+/*====================================
+	TARJETAS
+====================================*/
+.product{
+	background:rgb(253, 253, 234);
+	width:300px; 
+	padding:10px;
+	border-radius:10px;
+	box-shadow:0 0 10px rgba(0,0,0,.2);
+	transition:.4s;
+}
+.product:hover{
+	transform:scale(1.05);
+}
+.product img{
+	width:200px; 
+	height:200px;
+	object-fit:cover;
+	border-radius:10px;
+}
+.product h3{
+	margin-top:10px;
+	font-size:20px;
+}
+.product p{
+	margin:10px 0;
+	color:#0a0a0a;
+	font-size:10px;
+	font-weight:bold;
+}
+/*====================================
+	BOTONES
+====================================*/
+.product button{
+	background:#7e0b0b;
+	color:#e2c6c6;
+	border:none;
+	padding:10px;
+	border-radius:5px;
+	font-size:15px;
+	cursor:pointer;
+}
+.product button:hover{
+	background:#7e0b0b;
+	color:black;
+}
+/*====================================
+	FORMULARIO
+====================================*/
+
+.contacto{
+	width:50%;
+	margin:auto;
+	margin-top:10px;
+	margin-bottom:10px;
+	background:#fdfcfc;
+	padding:10px;
+	border-radius:10px;
+	box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.contacto h2,
+.contacto h3{
+	color:#7e0b0b;
+	text-align:center;
+	margin-bottom:10px;
+}
+
+.contacto input,
+.contacto textarea{
+	width:50%;
+	padding:15px;
+	margin-bottom:10px;
+	border:1px solid #b10707;
+	border-radius:4px;
+	font-size:10px;
+}
+
+/*====================================
+	BOTONES DEL FORMULARIO
+====================================*/
+.contacto input[type="submit"],
+.contacto input[type="reset"]{
+	width:auto;
+	background:#7e0b0b;
+	color:#fdfcfc;
+	padding:15px;
+	border:none;
+	cursor:pointer;
+}
+
+.contacto input[type="submit"]:hover,
+.contacto input[type="reset"]:hover{
+	background:#e2c6c6;
+	color:#7e0b0b(255, 242, 61);
+}
+
+/*====================================
+	PIE DE PÁGINA
+====================================*/
+
+footer{
+	background:#7e0b0b;
+	color:rgb(253, 252, 252);
+	text-align:center;
+	padding:15px;
+	font-size:15px;
+}
